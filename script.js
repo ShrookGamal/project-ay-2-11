@@ -57,7 +57,6 @@ document.body.insertAdjacentHTML('afterbegin',sprite+header);
 document.body.insertAdjacentHTML('beforeend',footer);
 
 $('#trk').innerHTML=[...kw,...kw].map(k=>`<span>${k}</span>`).join('');
-
 const mg=$('#mg');
 if(mg){
 const ph=[
@@ -67,8 +66,8 @@ const ph=[
 '036_y','037_x','038_x','039_x','040_x','041_x','042_y','044_x','045_x','046_x',
 '047_y','048_x'
 ];
-const SHOW=12,STEP=12;
-mg.innerHTML=ph.map((n,i)=>`<button class="mi gi${i<SHOW?' rev':' hid'}"${i<SHOW?' data-a="zoom" data-d="'+(i%3)+'"':''} aria-label="عرض الصورة"><img src="${encodeURI('images/photo_5789576715301491'+n+'.jpg')}" alt="من أعمال الفيروز لتنسيق الحدائق في جدة" loading="lazy"></button>`).join('');
+const SHOW=11,STEP=12;
+mg.insertAdjacentHTML('beforeend',ph.map((n,i)=>`<button class="mi gi${i<SHOW?' rev':' hid'}"${i<SHOW?' data-a="zoom" data-d="'+(i%3)+'"':''} aria-label="عرض الصورة"><img src="${encodeURI('images/photo_5789576715301491'+n+'.jpg')}" alt="من أعمال الفيروز لتنسيق الحدائق في جدة" loading="lazy"></button>`).join(''));
 const more=$('#mgm');
 const left=()=>$$('.gi.hid',mg);
 const sync=()=>{if(!left().length)more.parentElement.style.display='none'};

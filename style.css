@@ -317,7 +317,7 @@ section{padding:72px 0}
 .tile.big,.tile.wd{grid-column:span 1}
 .tile.big{padding:28px}
 .sv-grid{grid-template-columns:1fr;gap:56px}
-.mg{grid-template-columns:repeat(2,1fr);gap:10px}
+.mg{grid-template-columns:1fr;gap:16px}
 .mi{border-radius:18px}
 .tl::before{left:auto;right:32px;margin:0}
 .ts{grid-template-columns:64px 1fr;gap:14px}
@@ -337,3 +337,6 @@ section{padding:72px 0}
 }
 .sv::before{content:"";position:absolute;left:28px;right:28px;top:0;height:5px;border-radius:0 0 8px 8px;background:linear-gradient(90deg,var(--tq),var(--coral))}
 .sv .cb{padding-top:52px}
+.mi video{display:block;width:100%;height:100%;object-fit:contain;background:#000}
+.mv{background:#000}
+.mv::after{display:none}
